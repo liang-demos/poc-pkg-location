@@ -1,0 +1,4 @@
+#!/usr/bin/env node
+console.log("Registration (Entry) Location",process.argv[1])
+console.log("Real Location", import.meta.url)
+// console.log(process.argv)

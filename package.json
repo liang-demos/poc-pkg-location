@@ -1,0 +1,12 @@
+{
+  "name": "poc-pkg-location",
+  "description": "",
+  "bin": {
+  "poc-pkg": "bin"
+  },
+
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "packageManager": "pnpm@10.34.4"
+}
